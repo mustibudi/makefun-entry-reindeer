@@ -3,9 +3,8 @@
 import os
 
 ENTRY = (
-    "Meet Gary, Santa's backup: no flight hours, a borrowed harness "
-    "two sizes small, and he only applied because the ad said "
-    "'urgent — snacks provided.'"
+    "Meet Blister, who arrived in 2019 after Santa misread 'Blitzen' "
+    "on the roster and has been too polite to leave."
 )
 OUTPUT = "/output/entry.txt"
 
